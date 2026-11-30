@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Original WVS dataset and documentation
+/workspace/raw/
+/workspace/documentation/
+
+# Processed survey data
+/04_data/processed/
+
+# Previous local data folders (if still present)
+/04_data/raw/
+/04_data/documentation/
+
+# Sensitive administrative documents
+/06_admin/*.pdf
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
