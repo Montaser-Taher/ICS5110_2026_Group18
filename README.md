@@ -10,9 +10,9 @@ Department of Artificial Intelligence
 
 This repository contains our group project for the Applied Machine Learning (ICS5110) study unit.
 
-For this project, we will be working with the World Values Survey (WVS) Wave 7 dataset (2017–2022) to explore people's views across different countries and understand what factors may predict their responses.
+For this project, we are working with the World Values Survey (WVS) Wave 7 dataset (2017–2022) to investigate whether people's financial circumstances or their perceptions of corruption are better predictors of public confidence in government across countries with different economic backgrounds.
 
-Our aim is to apply different machine learning techniques, compare their results fairly, and understand their strengths, weaknesses and the impact of their predictions.
+Our aim is to compare the models fairly, understand their strengths and weaknesses, and investigate the predictive power of different groups of variables.
 
 We will also develop an interactive dashboard where users can explore the data, compare models and interact with the results.
 
@@ -25,7 +25,7 @@ We will also develop an interactive dashboard where users can explore the data, 
   - 1: Low confidence
 - **Dataset:** [World Values Survey Wave 7 (2017–2022)](https://www.worldvaluessurvey.org/)
 - **Selected countries:** Canada, Germany, Malaysia, Kenya, Ethiopia and Zimbabwe.
-- **Number of predictors:** 15
+- **Number of selected predictors:** 15, covering financial circumstances, perceived corruption, demographics and other control variables.
 - **Machine learning approach:** Supervised Learning – Binary Classification.
 
 ## Group Members
@@ -40,25 +40,32 @@ We will also develop an interactive dashboard where users can explore the data, 
 
 ## Project Objectives
 
-- Explore the dataset and select relevant variables.
-- Clean and prepare the data for machine learning ( Preprocessing phase )
-- Implement one machine learning technique per group member ( 5 teachniques in total )
+- Explore the dataset and select relevant predictors through statistical analysis.
+- Investigate missing values, variance, Spearman correlation, Chi-square association, Mutual Information and redundancy between predictors.
+- Clean and prepare the data for machine learning (Preprocessing phase).
+- Implement one machine learning technique per group member (5 techniques in total).
+- Use shared configuration, data loading and evaluation modules to ensure experimental consistency.
 - Compare all models using the same dataset, train-test split and evaluation metrics.
-- Understand model performance, confidence, decision thresholds and the cost of incorrect predictions.
+- Investigate whether financial circumstances or perceived corruption provide greater predictive power.
+- Compare model performance across countries with different economic backgrounds.
+- Understand model performance, prediction confidence, decision thresholds and the cost of incorrect predictions.
 - Build an interactive dashboard to present and explore our findings.
-- Report everystep and reson about it and Document how generative AI was used throughout the project.
+- Document and justify the decisions made throughout the project, including how generative AI was used.
 
 ## Technologies and Tools
 
-The tools we are currently considering for this project are:
+The tools we are currently using or considering for this project are:
 
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
+- SciPy
 - Matplotlib
 - Plotly
 - Streamlit
+- Jupyter Notebook
+- Git and GitHub
 
 Additional tools may be introduced as the project progresses.
 
@@ -77,19 +84,21 @@ Install the required dependencies:
 pip install -r 03_code/requirements.txt
 ```
 
-## Running the Project
-comming soon.
+The dataset is not included in the repository and can be obtained from the official [World Values Survey website](https://www.worldvaluessurvey.org/).
+
 
 ## Interactive Dashboard
 
-The dashboard will allow users to explore the dataset, compare model performance, adjust decision thresholds and better understand the results.
+The dashboard will allow users to explore the dataset, compare model performance, investigate country-level results, adjust decision thresholds and better understand the predictions.
 
-**Live URL:** Coming soon.
+It will also present comparisons between financial circumstances and perceived corruption to help answer our main research question.
+
+**Live URL:** https://ics51102026group18-5mltechforprediction.streamlit.app/
 
 ## Important Dates
 
 | Milestone | Date |
-|---|---|
+| --- | --- |
 | Dataset checkpoint | 8 December 2026 |
 | Final submission | 11 January 2027 |
 
@@ -97,7 +106,8 @@ The dashboard will allow users to explore the dataset, compare model performance
 
 Throughout the project, we will keep track of the resources, external code and AI tools we use. These will be referenced and documented in our report and Generative AI Journal.
 
+All group members are responsible for understanding, validating and documenting their implementations and experimental decisions.
 
-Currently in development.
+
 
 This repository serves as a shared workspace for Group 18, where we can collaborate, share our progress and keep everything organised throughout the assignment.
