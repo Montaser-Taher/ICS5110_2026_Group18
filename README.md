@@ -18,20 +18,25 @@ We will also develop an interactive dashboard where users can explore the data, 
 
 ## Research Topic
 
-- **Selected topic:** TBD
-- **Research question:** TBD
-- **Target variable:** TBD
-- **Dataset:** World Values Survey Wave 7
+- **Selected topic:** Predicting Public Confidence in Government Using Financial Circumstances and Perceived Corruption.
+- **Research question:** To what extent do financial circumstances and perceived corruption predict public confidence in government, and how does their predictive power differ across countries with different income levels?
+- **Target variable:** Q71 – Confidence in Government (Binary Classification).
+  - 0: High confidence
+  - 1: Low confidence
+- **Dataset:** [World Values Survey Wave 7 (2017–2022)](https://www.worldvaluessurvey.org/)
+- **Selected countries:** Canada, Germany, Malaysia, Kenya, Ethiopia and Zimbabwe.
+- **Number of predictors:** 15
+- **Machine learning approach:** Supervised Learning – Binary Classification.
 
 ## Group Members
 
-| Name |  ML Technique |
-|---|---|
-| Elmuntserbalah Taher | TBD |
-| Elisa Spiteri | TBD |
-| Natalya Stivala | TBD |
-| Liam Jake Vella | TBD |
-| Maya Bonnici | TBD |
+| Name | ML Technique |
+| --- | --- |
+| Elmuntserbalah Taher | Multi-Layer Perceptron (MLP) |
+| Elisa Spiteri | Logistic Regression (LR) |
+| Natalya Stivala | Gradient Boosting (GB) |
+| Liam Jake Vella | Support Vector Machine (SVM) |
+| Maya Bonnici | Random Forest (RF) |
 
 ## Project Objectives
 
@@ -85,7 +90,7 @@ The dashboard will allow users to explore the dataset, compare model performance
 
 | Milestone | Date |
 |---|---|
-| Dataset checkpoint | 5 December 2026 |
+| Dataset checkpoint | 8 December 2026 |
 | Final submission | 11 January 2027 |
 
 ## Academic Integrity
